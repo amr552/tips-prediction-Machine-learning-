@@ -1,4 +1,5 @@
-** A Smart Tip Predictor APP 
+## A Smart Tip Predictor APP
+
 you can test the app over this link https://hwnmvk2yfjex8vmuesooij.streamlit.app/ 
 it is a lightweight data-driven tool that suggests tip amounts based on guest and visit details. 
 Built with scikit-learn and Streamlit. 
