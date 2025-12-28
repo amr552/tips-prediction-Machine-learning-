@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+seaborn
+plotly
+streamlit
+gradio
+xgboost
